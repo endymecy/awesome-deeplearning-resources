@@ -238,6 +238,7 @@ More details in [corpus](corpus.md)
 
 # Other Resources
 
+- [AI Paper Notes (English Edition)](https://github.com/zhaoyang97/Paper-Notes-en) - Structured notes on deep learning papers from conferences including NeurIPS, ICLR, ICML, and CVPR.
 - [Synthical](https://synthical.com) - AI-powered collaborative research environment. You can use it to get recommendations of articles based on reading history, simplify papers, find out what articles are trending, search articles by meaning (not just keywords), create and share folders of articles, see lists of articles from specific companies and universities, and so on.
 
 # Contributors
