@@ -22,6 +22,7 @@ You should find the papers and software with star flag are more important or pop
 
 # Papers
 - [2026 year](papers/2026/mm.md)
+    - [deep learning](papers/2026/dl.md)
     - [computer vision](papers/2026/cv.md)
     - [multi model](papers/2026/mm.md)
 - [2024 year](papers/2024/mm.md)
